@@ -1,0 +1,19 @@
+[project]
+name = "workflow-agent"
+version = "0.1.0"
+description = "基于 LangGraph 的工作流 Agent - 自动化任务编排"
+requires-python = ">=3.10"
+dependencies = [
+    "langchain>=0.3.0",
+    "langchain-openai>=0.2.0",
+    "langgraph>=0.2.0",
+    "openai>=1.0.0",
+    "requests>=2.31.0",
+]
+
+[project.scripts]
+workflow-agent = "workflow_agent.cli:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
